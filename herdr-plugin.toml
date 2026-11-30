@@ -1,0 +1,18 @@
+id = "herdr-calm"
+name = "herdr-calm"
+version = "0.1.0"
+description = "A calm, low-stimulation herdr setup: soft light and dark themes, no sounds, shape-based status, clearer panes"
+min_herdr_version = "0.9.0"
+platforms = ["linux", "macos"]
+
+[[actions]]
+id = "apply"
+title = "Apply calm setup"
+description = "Back up your current config, install the calm theme and settings, and reload herdr."
+command = ["bash", "scripts/apply.sh"]
+
+[[actions]]
+id = "restore"
+title = "Restore previous config"
+description = "Put back the config that was saved before the calm setup was applied."
+command = ["bash", "scripts/restore.sh"]

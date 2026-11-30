@@ -1,6 +1,6 @@
-# herdr config for ADHD and neurodivergent-friendly use
-# Calm colors, no glare, no surprise sounds, status shown by shape as well as color.
-# Install: see README.md. Check: herdr config check. Apply: herdr server reload-config
+# herdr-calm: a calm, low-stimulation herdr setup built for focus and sensory comfort.
+# Soft colors, no glare, no surprise sounds, status shown by shape as well as color.
+# Install: see README.md. Check: herdr config check. Reload: herdr server reload-config
 
 onboarding = false
 
@@ -94,7 +94,7 @@ rows = [
 ]
 
 # ── Notifications ─────────────────────────────────────────────────────────────
-# No sounds: sudden audio is a common sensory trigger and breaks focus.
+# No sounds: sudden audio breaks focus and can be uncomfortable.
 [ui.sound]
 enabled = false
 
