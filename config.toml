@@ -1,0 +1,107 @@
+# herdr config for ADHD and neurodivergent-friendly use
+# Calm colors, no glare, no surprise sounds, status shown by shape as well as color.
+# Install: see README.md. Check: herdr config check. Apply: herdr server reload-config
+
+onboarding = false
+
+# ── Theme ─────────────────────────────────────────────────────────────────────
+# Follows your Mac's light/dark setting. The colors below are layered over the
+# built-in catppuccin base, and every text color passes WCAG AA contrast (4.5:1)
+# without reaching pure black or white, which reduces glare.
+[theme]
+name = "catppuccin"
+auto_switch = true
+dark_name = "catppuccin"
+light_name = "catppuccin-latte"
+
+# Dark: soft slate background, warm off-white text
+[theme.custom.dark]
+panel_bg = "#252A34"
+sidebar_bg = "#20242D"
+active_row_bg = "#323847"
+selection_bg = "#3A4152"
+text = "#E3DED3"
+subtext0 = "#B4B9C4"
+overlay0 = "#8C93A3"
+accent = "#86C1B9"
+green = "#9CC5A1"
+yellow = "#E2C98F"
+red = "#E8A09A"
+blue = "#92B6DB"
+teal = "#86C1B9"
+peach = "#E5B08C"
+mauve = "#BBA3D0"
+
+# Light: warm cream background (not stark white), soft charcoal text
+[theme.custom.light]
+panel_bg = "#F6F1E7"
+sidebar_bg = "#EDE6D8"
+active_row_bg = "#E6DFCF"
+selection_bg = "#DDD5C3"
+text = "#383C46"
+subtext0 = "#5A606E"
+overlay0 = "#666C7A"
+accent = "#2A7872"
+green = "#3A7449"
+yellow = "#85650F"
+red = "#B0463F"
+blue = "#34659A"
+teal = "#2A7872"
+peach = "#98562A"
+mauve = "#7B5A99"
+
+# ── Interface ─────────────────────────────────────────────────────────────────
+[ui]
+# Accent used for focus and borders. Tracks the theme accent above.
+accent = "#86C1B9"
+
+# Shape + color for agent state, so meaning never depends on color alone.
+status_indicators = "symbols"
+
+# Always see which pane is which, and keep panes visually separated.
+show_agent_labels_on_pane_borders = true
+pane_borders = "always"
+pane_gaps = true
+
+# Less chrome: hide the tab bar when there is only one tab.
+hide_tab_bar_when_single_tab = true
+
+# Orientation aids: name new workspaces and tabs, ask before closing.
+prompt_new_workspace_name = true
+prompt_new_tab_name = true
+confirm_close = true
+
+# Wider sidebar so names are not truncated.
+sidebar_width = 30
+sidebar_max_width = 40
+
+# Calmer scrolling.
+mouse_scroll_lines = 3
+
+# Sidebar rows: state symbol + name first, detail on the second line.
+[ui.sidebar.agents]
+row_gap = 1
+rows = [
+  ["state_icon", "workspace", "tab"],
+  ["state_text", "agent"],
+]
+
+[ui.sidebar.spaces]
+row_gap = 1
+rows = [
+  ["state_icon", "workspace"],
+  ["branch", "git_status"],
+]
+
+# ── Notifications ─────────────────────────────────────────────────────────────
+# No sounds: sudden audio is a common sensory trigger and breaks focus.
+[ui.sound]
+enabled = false
+
+# One quiet in-app toast, delayed so quick state changes do not flicker.
+[ui.toast]
+delivery = "herdr"
+delay_seconds = 3
+
+[ui.toast.herdr]
+position = "bottom-right"
