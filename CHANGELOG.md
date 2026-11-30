@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.0
+
+- Add support for the Herdr desktop app: `calm-dark` and `calm-light` themes, calm settings, `apply-app.sh` and `restore-app.sh`
+- Move the terminal config to `terminal/` and its scripts to `apply-terminal.sh` and `restore-terminal.sh`
+- Document split panes for seeing two things at once
+
 ## 0.1.0
 
 - Calm light and dark themes that follow the system appearance

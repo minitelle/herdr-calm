@@ -1,0 +1,8 @@
+{
+  "theme": { "light": "calm-light", "dark": "calm-dark" },
+  "sounds": { "enabled": false },
+  "font_size": 15,
+  "terminal_line_height": 1.3,
+  "font_ligatures": false,
+  "minimum_contrast": 4.5
+}

@@ -3,7 +3,7 @@
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
-SRC="${ROOT}/config.toml"
+SRC="${ROOT}/terminal/config.toml"
 DEST="${HERDR_CONFIG_PATH:-${XDG_CONFIG_HOME:-$HOME/.config}/herdr/config.toml}"
 BACKUP_DIR="$(dirname "${DEST}")/herdr-calm-backups"
 
@@ -30,4 +30,4 @@ cp "${SRC}" "${DEST}"
 echo "Applied calm setup to ${DEST}"
 herdr config check
 herdr server reload-config 2>/dev/null || echo "herdr is not running; settings apply next launch."
-echo "To undo: run the 'Restore previous config' action, or: bash scripts/restore.sh"
+echo "To undo: run the 'Restore previous config' action, or: bash scripts/restore-terminal.sh"
