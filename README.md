@@ -64,6 +64,10 @@ bash scripts/restore-terminal.sh    # undo
 
 This installs `terminal/config.toml` to `~/.config/herdr/config.toml`: calm themes, symbol status indicators, always-on pane labels and borders, no sounds, one quiet delayed toast, and a wider sidebar. Also available as the plugin actions `apply` and `restore` (`herdr plugin install minitelle/herdr-calm`).
 
+## Guides
+
+- [Herdr on iPhone](guides/herdr-on-iphone.md): reach your Mac's Herdr from your phone over Tailscale and SSH.
+
 ## Not covered
 
 The desktop app has no setting for status shapes, so status shows by color only.
