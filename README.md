@@ -6,6 +6,8 @@ A calm, low-stimulation look for [Herdr](https://herdr.dev/): soft light and dar
 
 Works with both the **Herdr desktop app** (`app/`) and the **terminal `herdr`** (`terminal/`). Tested with Herdr.app and herdr 0.9.5 on macOS.
 
+**On the go?** See [Herdr on your phone](guides/herdr-on-phone.md) to connect your phone to Herdr on your computer.
+
 ## Quick start: Herdr desktop app
 
 ```sh
@@ -66,7 +68,7 @@ This installs `terminal/config.toml` to `~/.config/herdr/config.toml`: calm them
 
 ## Guides
 
-- [Herdr on iPhone](guides/herdr-on-iphone.md): reach your Mac's Herdr from your phone over Tailscale and SSH.
+- [Herdr on your phone](guides/herdr-on-phone.md): connect your iPhone or Android phone to Herdr on your computer over Tailscale and SSH.
 
 ## Not covered
 
